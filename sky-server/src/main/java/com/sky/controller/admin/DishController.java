@@ -107,6 +107,8 @@ public class DishController {
     @ApiOperation("起售停售菜品")
     public Result<Object> startOrStop(@PathVariable Integer status, Long id){
         dishService.startOrStop(status,id);
+
+        cleanCache("dish_*");
         return Result.success();
     }
 
