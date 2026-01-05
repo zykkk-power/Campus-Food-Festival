@@ -171,6 +171,20 @@ public class DishServeiceImpl implements DishService {
     }
 
     /**
+     * 起售停售
+     * @param status
+     * @param id
+     */
+    public void startOrStop(Integer status, Long id) {
+        //先查菜品
+        Dish dish = dishMapper.getById(id);
+        //设置菜品状态
+        dish.setStatus(status);
+        //存回数据库
+        dishMapper.update(dish);
+    }
+
+    /**
      * 条件查询菜品和口味
      * @param dish
      * @return
