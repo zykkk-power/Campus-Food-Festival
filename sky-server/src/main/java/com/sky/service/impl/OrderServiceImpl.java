@@ -308,4 +308,11 @@ public class OrderServiceImpl implements OrderService {
         orderMapper.update(orders);
     }
 
+    @Override
+    public void delivery(Long id) {
+        Orders orders = orderMapper.getById(id);
+        orders.setStatus(Orders.COMPLETED);
+
+        orderMapper.update(orders);
+    }
 }
