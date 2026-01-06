@@ -30,4 +30,9 @@ public interface OrderMapper {
     @Select("select * from orders where id=#{id}")
     Orders getById(Long id);
 
+    /**
+     * 动态更新订单信息
+     * @param orders
+     */
+    void update(Orders orders);
 }

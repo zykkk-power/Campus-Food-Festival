@@ -39,4 +39,12 @@
         order by order_time desc
     </select>
 
+    <update id="update">
+        update orders
+        <set>
+            <if test="status!=null">status = #{status}</if>
+        </set>
+        where id = #{id}
+    </update>
+
 </mapper>
