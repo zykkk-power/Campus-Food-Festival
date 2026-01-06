@@ -19,3 +19,7 @@ sky:
   wechat:
     appid: ***REMOVED***
     secret: ***REMOVED***
+  shop:
+    address: 北京市海淀区上地十街10号
+  baidu:
+    ak: ***REMOVED***
