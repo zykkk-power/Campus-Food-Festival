@@ -2,6 +2,7 @@ package com.sky.service;
 
 import com.sky.vo.TurnoverReportVO;
 
+import javax.servlet.http.HttpServletResponse;
 import java.time.LocalDate;
 
 public interface ReportService {
@@ -12,4 +13,10 @@ public interface ReportService {
      * @return
      */
     TurnoverReportVO getTurnoverStatistics(LocalDate begin, LocalDate end);
+
+    /**
+     * 导出运行数据报表
+     * @param response
+     */
+    void exportBusinessData(HttpServletResponse response);
 }

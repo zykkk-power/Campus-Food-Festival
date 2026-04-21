@@ -1,6 +1,19 @@
+target/
 **/target/
-.idea
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
 *.iml
-*.class
-*Test.java
-**/test/
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### Local runtime ###
+*.log
+*.pid
+
+### OS ###
+.DS_Store
+Thumbs.db
